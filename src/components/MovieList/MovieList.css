@@ -1,0 +1,52 @@
+.movie_list_header {
+    padding: 10px 30px;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.movie_list_heading {
+    color: #ffe400;
+}
+
+.movie_list_fs {
+    margin: 0px 15px;
+    gap: 25px;
+}
+
+.movie_filter {
+    justify-content: space-evenly;
+    list-style: none;
+    font-size: 16px
+
+}
+
+.movie_filter>li {
+    padding: 5px 10px;
+    cursor: pointer;
+
+}
+
+.movie_filter_item.active {
+
+    border-bottom: 1px solid white;
+    font-weight: 500;
+}
+
+.movie_sorting {
+    border: none;
+    outline: none;
+    font-family: inherit;
+    padding: 5px 5px;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 5px;
+    height: 35px;
+    text-align: center;
+    cursor: pointer;
+
+}
+.movie_cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
