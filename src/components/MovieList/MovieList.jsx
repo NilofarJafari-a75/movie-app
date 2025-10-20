@@ -20,6 +20,7 @@ const MovieList = () => {
         setMinrate(rate)
         const filtered = movies.filter((movie)=> movie.vote_average >= rate)
         setMovies(filtered)
+        console.log(filtered);
     }
 
     return (
