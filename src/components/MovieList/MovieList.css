@@ -5,7 +5,7 @@
 }
 
 .movie_list_heading {
-    color: #ffe400;
+    color: var(--heading_color);
 }
 
 .movie_list_fs {
@@ -33,6 +33,8 @@
 }
 
 .movie_sorting {
+    background: var(--selection_bg);
+    color: var( --selection_color);
     border: none;
     outline: none;
     font-family: inherit;
